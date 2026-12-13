@@ -9,3 +9,4 @@ scipy
 matplotlib
 torchmetrics
 pycocotools
+pytest

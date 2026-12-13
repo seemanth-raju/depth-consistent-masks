@@ -8,7 +8,7 @@ MODE=runc   (B) region-wise uncertainty, no alpha: learned log-variances [det, o
 MODE=both   (A + B) region-wise uncertainty with the depth-consistent object mask.
 Env: SEED, RUN_TAG (nov_<MODE>), CKPT_DIR (models/objdepth), OBJ_W (5), DM_TAU (0.15), DM_MIN (1.5),
      NUM_WORKERS (6), EPOCHS (via train_joint_v2, default 20).
-Saves {RUN_TAG}_s{SEED}_last.pt and _best.pt, so mac_eval_*.py can evaluate it next to the paper-1 models.
+Saves {RUN_TAG}_s{SEED}_last.pt and _best.pt, so eval_joint_*.py can evaluate it next to the paper-1 models.
 """
 import contextlib
 import os

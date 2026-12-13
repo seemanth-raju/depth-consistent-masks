@@ -1,7 +1,7 @@
 """da_eval.py - evaluate Depth Anything V2-Small runs (zero-shot + fine-tuned) on our KITTI val split.
 
 Prints per model: standard metrics on all LiDAR pixels (AbsRel, SqRel, RMSE, d<1.25), AbsRel in GT boxes and by
-distance band, per-object AbsRel by visibility (label-anchored, as mac_eval_occlusion.py), and a paired comparison
+distance band, per-object AbsRel by visibility (label-anchored, as eval_joint_objects.py), and a paired comparison
 (% objects improved) against REF.
 Run: TAGS=zeroshot,da_uniform,da_box,da_dmask REF=da_box PYTORCH_ENABLE_MPS_FALLBACK=1 python da_eval.py | tee da_eval.txt
 """

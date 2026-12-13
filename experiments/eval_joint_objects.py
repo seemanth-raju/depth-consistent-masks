@@ -1,5 +1,5 @@
 """
-mac_eval_occlusion.py - per-object depth error on KITTI val, split by visibility (paper 2's key test).
+eval_joint_objects.py - per-object depth error on KITTI val, split by visibility (paper 2's key test).
 
 Object pixels are LiDAR points inside the object's 2D box whose GT depth lies within BAND metres (default 3)
 of the object's 3D centre depth z from the KITTI label. This uses the label's own 3D position, so it is
@@ -12,7 +12,7 @@ Per model: mean per-object AbsRel per category (mean over seeds), and, paired pe
 (default objawareunc = paper 1's best), the % of objects improved and the median relative change.
 
 Run:  TAGS=uniform,objawareunc,nov_dmask,nov_runc,nov_both PYTORCH_ENABLE_MPS_FALLBACK=1 \
-        python mac_eval_occlusion.py | tee mac_eval_occlusion.txt
+        python eval_joint_objects.py | tee eval_joint_objects.txt
 """
 import os
 import statistics as st
