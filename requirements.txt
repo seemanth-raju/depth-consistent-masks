@@ -1,0 +1,11 @@
+torch>=2.1
+torchvision
+transformers>=4.45
+timm
+numpy
+opencv-python
+pillow
+scipy
+matplotlib
+torchmetrics
+pycocotools
