@@ -89,14 +89,14 @@ def main():
                 continue
             for c in CATS:
                 res[t][c].append(br[c])
-            print(f"{t:9s} s{sd} | " + " | ".join(f"{c} {br[c]:.3f}" for c in CATS))
+            print(f"{t:9s} s{sd} | " + " | ".join(f"{c} {br[c]:.4f}" for c in CATS))
 
     print("\n=== mean AbsRel by region (lower is better) ===")
     header = f"{'model':9s} | " + " | ".join(f"{c:9s}" for c in CATS)
     print(header)
     for t in TAGS:
         if res[t]["overall"]:
-            print(f"{t:9s} | " + " | ".join(f"{st.mean(res[t][c]):9.3f}" for c in CATS))
+            print(f"{t:9s} | " + " | ".join(f"{st.mean(res[t][c]):9.4f}" for c in CATS))
 
 
 if __name__ == "__main__":
